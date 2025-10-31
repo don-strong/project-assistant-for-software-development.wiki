@@ -1,4 +1,3 @@
-# Design Notes
 ### Back-End Structures
 [Database schema v1.pdf](https://github.com/user-attachments/files/23201022/Database.schema.v1.pdf)
 
