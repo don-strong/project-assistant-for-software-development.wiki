@@ -1,8 +1,16 @@
-### Back-End Structures
+## Back-End Structures
 [Database schema v1.pdf](https://github.com/user-attachments/files/23201022/Database.schema.v1.pdf)
 
-[BackEnd UML v2.pdf](https://github.com/user-attachments/files/23319042/BackEnd.UML.v2.pdf)
+[BackEnd UML v3.pdf](https://github.com/user-attachments/files/23445728/BackEnd.UML.v3.pdf)
+* updated class structure, more realistic grouping of logic functions
+* updated interface implementation, better reflects updated class structure and intended common methods
+* updated timer class requirements
 
-### Front-End Structures
+## Front-End Structures
 
 [FXML and Controllers.pdf](https://github.com/user-attachments/files/23288799/FXML.and.Controllers.pdf)
+
+
+***
+### previous document versions
+[BackEnd UML v2.pdf](https://github.com/user-attachments/files/23319042/BackEnd.UML.v2.pdf)
