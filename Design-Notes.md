@@ -1,3 +1,9 @@
+
+[Project Proposal for AI Assistant.pdf](https://github.com/user-attachments/files/23513039/Project.Proposal.for.AI.Assistant.pdf)<br>
+[Assistant for Developers Requirements Doc.xlsx](https://github.com/user-attachments/files/23513008/Assistant.for.Developers.Requirements.Doc.xlsx)<br>
+[Project_Plan_and_Collaboration.docx](https://github.com/user-attachments/files/23513034/Project_Plan_and_Collaboration.docx)<br>
+
+
 ## Back-End Structures
 [Database schema v1.pdf](https://github.com/user-attachments/files/23201022/Database.schema.v1.pdf)
 
@@ -5,6 +11,7 @@
 * updated class structure, more realistic grouping of logic functions
 * updated interface implementation, better reflects updated class structure and intended common methods
 * updated timer class requirements
+
 
 ## Front-End Structures
 
