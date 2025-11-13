@@ -1,5 +1,4 @@
 
-[Project Proposal for AI Assistant.pdf](https://github.com/user-attachments/files/23513039/Project.Proposal.for.AI.Assistant.pdf)<br>
 [Assistant for Developers Requirements Doc.xlsx](https://github.com/user-attachments/files/23513008/Assistant.for.Developers.Requirements.Doc.xlsx)<br>
 [Project_Plan_and_Collaboration.docx](https://github.com/user-attachments/files/23513034/Project_Plan_and_Collaboration.docx)<br>
 
