@@ -1,6 +1,6 @@
 
-[Assistant for Developers Requirements Doc.xlsx](https://github.com/user-attachments/files/23513008/Assistant.for.Developers.Requirements.Doc.xlsx)<br>
-[Project_Plan_and_Collaboration.docx](https://github.com/user-attachments/files/23513034/Project_Plan_and_Collaboration.docx)<br>
+[Assistant for Developers Requirements Doc.xlsx](https://github.com/user-attachments/files/23515514/Assistant.for.Developers.Requirements.Doc.xlsx)<br>
+[Project_Plan_and_Collaboration.docx (annotated)](https://github.com/user-attachments/files/23513034/Project_Plan_and_Collaboration.docx)<br>
 
 
 ## Back-End Structures
