@@ -16,9 +16,8 @@
 ## Front-End Structures
 
 [FXML and Controllers.pdf](https://github.com/user-attachments/files/23288799/FXML.and.Controllers.pdf)
+[UI Design Mockups.pdf](https://github.com/user-attachments/files/23516630/UI.Design.Mockups.pdf)
 
-![IMG_3881](https://github.com/user-attachments/assets/4dba83af-f2e0-4f03-9063-75fe42faba83)
-![IMG_3882](https://github.com/user-attachments/assets/d9d0ea1c-bcbb-45fb-9791-1327f61e7442)
 
 
 ***
